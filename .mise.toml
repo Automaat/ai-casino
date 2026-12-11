@@ -3,7 +3,7 @@ python = "3.15.3"
 "pipx:uv" = "0.13.14"
 "pipx:ruff" = "0.17.7"
 "pipx:semgrep" = "1.189.0"
-ollama = "0.40.21"
+ollama = "0.40.22"
 
 [tasks.lint]
 description = "Run ruff linter"
