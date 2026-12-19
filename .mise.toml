@@ -2,7 +2,7 @@
 python = "3.15.3"
 "pipx:uv" = "0.13.17"
 "pipx:ruff" = "0.17.8"
-"pipx:semgrep" = "1.189.0"
+"pipx:semgrep" = "1.190.0"
 ollama = "0.40.24"
 
 [tasks.lint]
