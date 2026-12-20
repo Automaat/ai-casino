@@ -11,7 +11,7 @@ dependencies = [
     "numpy==2.5.5",
     # Sentiment Analysis
     "transformers==5.27.1",
-    "torch==2.15.0",
+    "torch==2.16.0",
     # LLM & Agents
     "openai==3.74.1",
     "anthropic==2.23.0",
