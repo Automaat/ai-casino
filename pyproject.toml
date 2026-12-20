@@ -47,7 +47,7 @@ dependencies = [
     "packaging>=24.0",  # Required by langsmith (transitive dependency)
     # API Server
     "fastapi==0.168.3",
-    "uvicorn[standard]==0.57.0",
+    "uvicorn[standard]==0.58.0",
     # CLI & TUI
     "typer==0.29.5",
     "textual==8.2.8",
