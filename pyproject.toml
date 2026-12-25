@@ -26,7 +26,7 @@ dependencies = [
     "bokeh>=3.10,<3.11",  # backtesting 0.6.5 incompatible with bokeh 3.8+
     # Optimization
     "optuna==5.1.0",
-    "riskfolio-lib==8.0.0",
+    "riskfolio-lib==8.0.1",
     "quantstats==0.0.86",
     # Database
     "sqlalchemy[asyncio]==2.1.10",
