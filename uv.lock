@@ -125,7 +125,7 @@ requires-dist = [
     { name = "requests", specifier = ">=2.33.0" },
     { name = "result", specifier = "==0.17.0" },
     { name = "rich", specifier = "==15.0.0" },
-    { name = "riskfolio-lib", specifier = "==8.0.1" },
+    { name = "riskfolio-lib", specifier = "==8.0.2" },
     { name = "snakeviz", marker = "extra == 'profiling'", specifier = ">=2.2.0" },
     { name = "sqlalchemy", extras = ["asyncio"], specifier = "==2.1.10" },
     { name = "tenacity", specifier = "==9.2.1" },
@@ -2218,7 +2218,7 @@ wheels = [
 
 [[package]]
 name = "riskfolio-lib"
-version = "8.0.1"
+version = "8.0.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "arch" },
@@ -2237,11 +2237,11 @@ dependencies = [
     { name = "vectorbt" },
     { name = "xlsxwriter" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ae/d3/19c74336f60b24efc322433b04da56b3bfd8958ad09da28fb17fc7547902/riskfolio_lib-8.0.1.tar.gz", hash = "sha256:5989f7bbf75d9fb759d56818f81b6431679c6f78fce667e423458da6588a5fc6", size = 4053882, upload-time = "2026-12-24T19:03:57.538Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/80/62/a38020064b5cd5fb9534814269ae694c40893ca0e780eb7847ac6038e28f/riskfolio_lib-8.0.2.tar.gz", hash = "sha256:400fcbaf364bdad7304c6718dfdb9830706c1f6539e20e7d6e5e94788ba63584", size = 4053973, upload-time = "2026-12-26T00:42:55.728Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1c/05/4efe4b321abdf584e54955946062266a63002bc45c79b2775a9a9bc56e00/riskfolio_lib-8.0.1-cp315-cp315-macosx_10_15_x86_64.whl", hash = "sha256:3c48c1673aeef626cca5efb7d894a17cd5a00e0e548658010a7d179b204d0fa8", size = 308712, upload-time = "2026-12-24T19:03:53.32Z" },
-    { url = "https://files.pythonhosted.org/packages/5d/a1/46d9eda34b587ac76f0919590bdec5d78f923e0f8e6aa7576371592ca957/riskfolio_lib-8.0.1-cp315-cp315-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:c33ded715bef09b4e3e9ebd3eff87dfd3f4a9a1e43cc50167d060bab295a0128", size = 305822, upload-time = "2026-12-24T19:03:54.384Z" },
-    { url = "https://files.pythonhosted.org/packages/62/61/c89a70b551378c44c456648759753eefa8a3a0c826671a04c0d15e787d86/riskfolio_lib-8.0.1-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:3e6c406cd5f3dcc65e172b5545fa776b99e5200b4606dcba919743db8b0aa852", size = 317759, upload-time = "2026-12-24T19:03:55.418Z" },
+    { url = "https://files.pythonhosted.org/packages/91/a8/d6a8ee74b071648dd272b3060df79a7569be94465a62cac2bb605f25d86f/riskfolio_lib-8.0.2-cp315-cp315-macosx_10_15_x86_64.whl", hash = "sha256:b62e1d232a369f550e5cab64af08ed1d0f72144324f033e022090fccef400c27", size = 308724, upload-time = "2026-12-26T00:42:51.004Z" },
+    { url = "https://files.pythonhosted.org/packages/41/60/1339d0f3b73ea208f3aae9c3ec4160438dc21a882ace66e0c949dc78483b/riskfolio_lib-8.0.2-cp315-cp315-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:f50ac5fc497d71ee22ce65f014fefe25cc1187ddd5ad02d3f1660b7a985f31c0", size = 305836, upload-time = "2026-12-26T00:42:52.053Z" },
+    { url = "https://files.pythonhosted.org/packages/65/59/202ced24ce3e3a2eb01d031ad88a3e51756e84df7bbd06b5e4b0d79747f1/riskfolio_lib-8.0.2-cp315-cp315-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:6793c1e94111977ac298590a954bce7ac2d781d96c1feba3bc29dffdc506578d", size = 317773, upload-time = "2026-12-26T00:42:52.938Z" },
 ]
 
 [[package]]
