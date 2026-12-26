@@ -49,7 +49,7 @@ dependencies = [
     "fastapi==0.168.5",
     "uvicorn[standard]==0.58.0",
     # CLI & TUI
-    "typer==0.29.5",
+    "typer==0.30.1",
     "textual==8.2.8",
     "dependency-injector==4.49.1",  # DI container infrastructure
     "result==0.17.0",  # Go-style error handling
