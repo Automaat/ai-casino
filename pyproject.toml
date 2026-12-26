@@ -37,7 +37,7 @@ dependencies = [
     "praw==8.0.3",
     # Utilities
     "tenacity==9.2.1",
-    "python-dotenv==1.2.4",
+    "python-dotenv==1.2.5",
     "python-dateutil==4.0.0",
     "rich==15.0.0",
     "loguru==0.8.0",
